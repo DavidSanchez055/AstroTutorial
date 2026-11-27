@@ -1,0 +1,26 @@
+body{
+    height: auto;
+    width: auto;
+    background-color:black;
+    padding: 0;
+    margin: 0;
+    margin-top: 0;
+    color: white;
+}
+header{
+    background-color: blue;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem;
+    padding-top:0 ;
+    padding-bottom: 0;
+    height: 10vh;
+}
+.content{
+    margin:1rem;
+}
+h1{
+    padding: 0;
+    margin: 0;
+}
